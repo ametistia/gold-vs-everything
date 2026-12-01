@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2026-11-30T02:50:44Z",
+  "updatedAt": "2026-12-01T10:03:54Z",
   "gold": {
     "symbol": "GC=F",
-    "price": 3691.6,
-    "previousClose": 3639.6,
-    "change": 52.0,
-    "changePercent": 1.43,
-    "dayHigh": 3731.3,
-    "dayLow": 3675.7,
-    "date": "2026-11-29"
+    "price": 3674.4,
+    "previousClose": 3665.8,
+    "change": 8.6,
+    "changePercent": 0.23,
+    "dayHigh": 3684.9,
+    "dayLow": 3613.1,
+    "date": "2026-12-01"
   },
   "silver": {
     "symbol": "SI=F",
-    "price": 44.28,
-    "previousClose": 43.17,
-    "change": 1.11,
-    "changePercent": 2.57,
-    "dayHigh": 45.23,
-    "dayLow": 43.84,
-    "date": "2026-11-29"
+    "price": 44.19,
+    "previousClose": 42.92,
+    "change": 1.27,
+    "changePercent": 2.96,
+    "dayHigh": 44.45,
+    "dayLow": 42.77,
+    "date": "2026-12-01"
   },
   "oil": {
     "symbol": "CL=F",
-    "price": 83.41,
-    "previousClose": 83.08,
-    "change": 0.33,
-    "changePercent": 0.4,
-    "dayHigh": 83.56,
-    "dayLow": 82.72,
-    "date": "2026-11-29"
+    "price": 83.18,
+    "previousClose": 82.4,
+    "change": 0.78,
+    "changePercent": 0.95,
+    "dayHigh": 84.4,
+    "dayLow": 82.29,
+    "date": "2026-12-01"
   },
   "bitcoin": {
     "symbol": "BTC-USD",
-    "price": 60448.04,
-    "previousClose": 60448.04,
-    "change": 0.0,
-    "changePercent": 0.0,
-    "dayHigh": 60327.91,
-    "dayLow": 59590.96,
-    "date": "2026-11-30"
+    "price": 60906.07,
+    "previousClose": 59535.66,
+    "change": 1370.41,
+    "changePercent": 2.3,
+    "dayHigh": 61182.02,
+    "dayLow": 59228.43,
+    "date": "2026-12-01"
   },
   "sp500": {
     "symbol": "^GSPC",
-    "price": 7297.49,
-    "previousClose": 7182.78,
-    "change": 114.71,
-    "changePercent": 1.6,
-    "dayHigh": 7304.1,
-    "dayLow": 7211.46,
-    "date": "2026-11-27"
+    "price": 7344.73,
+    "previousClose": 7297.49,
+    "change": 47.24,
+    "changePercent": 0.65,
+    "dayHigh": 7372.7,
+    "dayLow": 7304.94,
+    "date": "2026-11-30"
   }
 }
