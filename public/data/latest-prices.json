@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2026-12-07T02:45:01Z",
+  "updatedAt": "2026-12-08T07:12:34Z",
   "gold": {
     "symbol": "GC=F",
-    "price": 3797.9,
-    "previousClose": 3783.3,
-    "change": 14.6,
-    "changePercent": 0.39,
-    "dayHigh": 3847.8,
-    "dayLow": 3779.5,
-    "date": "2026-12-06"
+    "price": 3813.8,
+    "previousClose": 3784.8,
+    "change": 29.0,
+    "changePercent": 0.77,
+    "dayHigh": 3820.9,
+    "dayLow": 3786.6,
+    "date": "2026-12-08"
   },
   "silver": {
     "symbol": "SI=F",
-    "price": 46.13,
-    "previousClose": 45.68,
-    "change": 0.45,
-    "changePercent": 0.98,
-    "dayHigh": 47.42,
-    "dayLow": 46.0,
-    "date": "2026-12-06"
+    "price": 45.99,
+    "previousClose": 44.63,
+    "change": 1.36,
+    "changePercent": 3.05,
+    "dayHigh": 46.22,
+    "dayLow": 45.21,
+    "date": "2026-12-08"
   },
   "oil": {
     "symbol": "CL=F",
-    "price": 84.18,
-    "previousClose": 83.15,
-    "change": 1.03,
-    "changePercent": 1.24,
-    "dayHigh": 84.23,
-    "dayLow": 82.86,
-    "date": "2026-12-06"
+    "price": 81.1,
+    "previousClose": 81.59,
+    "change": -0.49,
+    "changePercent": -0.6,
+    "dayHigh": 81.55,
+    "dayLow": 80.8,
+    "date": "2026-12-08"
   },
   "bitcoin": {
     "symbol": "BTC-USD",
-    "price": 46958.33,
-    "previousClose": 46958.33,
-    "change": 0.0,
-    "changePercent": 0.0,
-    "dayHigh": 47071.59,
-    "dayLow": 45856.26,
-    "date": "2026-12-07"
+    "price": 47489.9,
+    "previousClose": 47403.43,
+    "change": 86.46,
+    "changePercent": 0.18,
+    "dayHigh": 47627.95,
+    "dayLow": 46555.21,
+    "date": "2026-12-08"
   },
   "sp500": {
     "symbol": "^GSPC",
-    "price": 7297.07,
-    "previousClose": 7405.98,
-    "change": -108.91,
-    "changePercent": -1.47,
-    "dayHigh": 7372.14,
-    "dayLow": 7269.2,
-    "date": "2026-12-04"
+    "price": 7222.54,
+    "previousClose": 7297.07,
+    "change": -74.53,
+    "changePercent": -1.02,
+    "dayHigh": 7265.63,
+    "dayLow": 7200.67,
+    "date": "2026-12-07"
   }
 }
