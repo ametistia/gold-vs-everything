@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2026-12-10T09:51:26Z",
+  "updatedAt": "2026-12-11T11:00:13Z",
   "gold": {
     "symbol": "GC=F",
-    "price": 3786.8,
-    "previousClose": 3801.8,
-    "change": -15.0,
-    "changePercent": -0.39,
-    "dayHigh": 3867.1,
-    "dayLow": 3777.1,
-    "date": "2026-12-10"
+    "price": 3753.1,
+    "previousClose": 3745.8,
+    "change": 7.3,
+    "changePercent": 0.19,
+    "dayHigh": 3756.5,
+    "dayLow": 3662.3,
+    "date": "2026-12-11"
   },
   "silver": {
     "symbol": "SI=F",
-    "price": 45.25,
-    "previousClose": 45.47,
-    "change": -0.22,
-    "changePercent": -0.48,
-    "dayHigh": 47.26,
-    "dayLow": 44.97,
-    "date": "2026-12-10"
+    "price": 44.19,
+    "previousClose": 43.9,
+    "change": 0.28,
+    "changePercent": 0.64,
+    "dayHigh": 44.22,
+    "dayLow": 42.51,
+    "date": "2026-12-11"
   },
   "oil": {
     "symbol": "CL=F",
-    "price": 82.21,
-    "previousClose": 82.01,
-    "change": 0.2,
-    "changePercent": 0.24,
-    "dayHigh": 82.38,
-    "dayLow": 81.21,
-    "date": "2026-12-10"
+    "price": 77.2,
+    "previousClose": 81.91,
+    "change": -4.71,
+    "changePercent": -5.75,
+    "dayHigh": 81.39,
+    "dayLow": 77.07,
+    "date": "2026-12-11"
   },
   "bitcoin": {
     "symbol": "BTC-USD",
-    "price": 47870.68,
-    "previousClose": 50420.13,
-    "change": -2549.45,
-    "changePercent": -5.06,
-    "dayHigh": 50426.25,
-    "dayLow": 47498.36,
-    "date": "2026-12-10"
+    "price": 46774.35,
+    "previousClose": 46876.63,
+    "change": -102.28,
+    "changePercent": -0.22,
+    "dayHigh": 47393.34,
+    "dayLow": 46239.51,
+    "date": "2026-12-11"
   },
   "sp500": {
     "symbol": "^GSPC",
-    "price": 7258.07,
-    "previousClose": 7257.08,
-    "change": 0.99,
-    "changePercent": 0.01,
-    "dayHigh": 7287.51,
-    "dayLow": 7157.31,
-    "date": "2026-12-09"
+    "price": 7046.57,
+    "previousClose": 7258.07,
+    "change": -211.5,
+    "changePercent": -2.91,
+    "dayHigh": 7266.13,
+    "dayLow": 7038.67,
+    "date": "2026-12-10"
   }
 }
