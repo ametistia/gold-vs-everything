@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-11T11:00:13Z",
+  "updatedAt": "2026-12-12T11:18:44Z",
   "gold": {
     "symbol": "GC=F",
-    "price": 3753.1,
+    "price": 3743.7,
     "previousClose": 3745.8,
-    "change": 7.3,
-    "changePercent": 0.19,
-    "dayHigh": 3756.5,
+    "change": -2.1,
+    "changePercent": -0.06,
+    "dayHigh": 3763.1,
     "dayLow": 3662.3,
     "date": "2026-12-11"
   },
   "silver": {
     "symbol": "SI=F",
-    "price": 44.19,
+    "price": 43.29,
     "previousClose": 43.9,
-    "change": 0.28,
-    "changePercent": 0.64,
-    "dayHigh": 44.22,
-    "dayLow": 42.51,
+    "change": -0.61,
+    "changePercent": -1.39,
+    "dayHigh": 43.49,
+    "dayLow": 42.24,
     "date": "2026-12-11"
   },
   "oil": {
@@ -27,27 +27,27 @@
     "change": -4.71,
     "changePercent": -5.75,
     "dayHigh": 81.39,
-    "dayLow": 77.07,
+    "dayLow": 75.68,
     "date": "2026-12-11"
   },
   "bitcoin": {
     "symbol": "BTC-USD",
-    "price": 46774.35,
-    "previousClose": 46876.63,
-    "change": -102.28,
-    "changePercent": -0.22,
-    "dayHigh": 47393.34,
-    "dayLow": 46239.51,
-    "date": "2026-12-11"
+    "price": 47748.38,
+    "previousClose": 46930.45,
+    "change": 817.93,
+    "changePercent": 1.74,
+    "dayHigh": 47763.07,
+    "dayLow": 46934.47,
+    "date": "2026-12-12"
   },
   "sp500": {
     "symbol": "^GSPC",
-    "price": 7046.57,
-    "previousClose": 7258.07,
-    "change": -211.5,
-    "changePercent": -2.91,
-    "dayHigh": 7266.13,
-    "dayLow": 7038.67,
-    "date": "2026-12-10"
+    "price": 7066.17,
+    "previousClose": 7046.57,
+    "change": 19.6,
+    "changePercent": 0.28,
+    "dayHigh": 7124.74,
+    "dayLow": 7029.13,
+    "date": "2026-12-11"
   }
 }
