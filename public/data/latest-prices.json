@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2026-12-14T09:36:45Z",
+  "updatedAt": "2026-12-15T15:32:57Z",
   "gold": {
     "symbol": "GC=F",
-    "price": 3713.3,
-    "previousClose": 3713.3,
-    "change": 0.0,
-    "changePercent": 0.0,
-    "dayHigh": 3770.5,
-    "dayLow": 3708.6,
-    "date": "2026-12-14"
+    "price": 3713.9,
+    "previousClose": 3689.6,
+    "change": 24.3,
+    "changePercent": 0.66,
+    "dayHigh": 3734.5,
+    "dayLow": 3673.3,
+    "date": "2026-12-15"
   },
   "silver": {
     "symbol": "SI=F",
-    "price": 42.95,
-    "previousClose": 42.95,
-    "change": 0.0,
-    "changePercent": 0.0,
-    "dayHigh": 44.33,
-    "dayLow": 42.81,
-    "date": "2026-12-14"
+    "price": 43.01,
+    "previousClose": 41.73,
+    "change": 1.28,
+    "changePercent": 3.06,
+    "dayHigh": 43.49,
+    "dayLow": 41.9,
+    "date": "2026-12-15"
   },
   "oil": {
     "symbol": "CL=F",
-    "price": 77.99,
-    "previousClose": 77.99,
-    "change": 0.0,
-    "changePercent": 0.0,
-    "dayHigh": 78.17,
-    "dayLow": 76.78,
-    "date": "2026-12-14"
+    "price": 76.42,
+    "previousClose": 77.52,
+    "change": -1.1,
+    "changePercent": -1.42,
+    "dayHigh": 78.05,
+    "dayLow": 76.36,
+    "date": "2026-12-15"
   },
   "bitcoin": {
     "symbol": "BTC-USD",
-    "price": 46774.82,
-    "previousClose": 47585.77,
-    "change": -810.95,
-    "changePercent": -1.7,
-    "dayHigh": 47920.72,
-    "dayLow": 46799.84,
-    "date": "2026-12-14"
+    "price": 44764.53,
+    "previousClose": 45696.64,
+    "change": -932.11,
+    "changePercent": -2.04,
+    "dayHigh": 45887.01,
+    "dayLow": 43655.39,
+    "date": "2026-12-15"
   },
   "sp500": {
     "symbol": "^GSPC",
-    "price": 7066.17,
-    "previousClose": 7046.57,
-    "change": 19.6,
-    "changePercent": 0.28,
-    "dayHigh": 7124.74,
-    "dayLow": 7029.13,
-    "date": "2026-12-11"
+    "price": 6960.08,
+    "previousClose": 6984.58,
+    "change": -24.5,
+    "changePercent": -0.35,
+    "dayHigh": 7025.14,
+    "dayLow": 6949.06,
+    "date": "2026-12-15"
   }
 }
