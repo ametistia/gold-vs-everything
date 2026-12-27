@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:28:10Z",
+  "updatedAt": "2026-12-27T00:58:37Z",
   "gold": {
     "symbol": "GC=F",
     "price": 3646.7,
@@ -32,13 +32,13 @@
   },
   "bitcoin": {
     "symbol": "BTC-USD",
-    "price": 49955.07,
-    "previousClose": 49955.07,
+    "price": 49261.73,
+    "previousClose": 49261.73,
     "change": 0.0,
     "changePercent": 0.0,
-    "dayHigh": 49952.66,
-    "dayLow": 49705.94,
-    "date": "2026-12-26"
+    "dayHigh": 49397.95,
+    "dayLow": 49266.28,
+    "date": "2026-12-27"
   },
   "sp500": {
     "symbol": "^GSPC",
