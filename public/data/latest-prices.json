@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:49:04Z",
+  "updatedAt": "2027-01-01T01:58:43Z",
   "gold": {
     "error": "No data available"
   },
@@ -11,22 +11,22 @@
   },
   "bitcoin": {
     "symbol": "BTC-USD",
-    "price": 50734.85,
-    "previousClose": 50734.85,
+    "price": 49138.1,
+    "previousClose": 49138.1,
     "change": 0.0,
     "changePercent": 0.0,
-    "dayHigh": 51566.57,
-    "dayLow": 49927.26,
-    "date": "2026-12-31"
+    "dayHigh": 49405.07,
+    "dayLow": 49080.52,
+    "date": "2027-01-01"
   },
   "sp500": {
     "symbol": "^GSPC",
-    "price": 7331.44,
-    "previousClose": 7393.4,
-    "change": -61.96,
-    "changePercent": -0.84,
-    "dayHigh": 7401.7,
-    "dayLow": 7300.64,
-    "date": "2026-12-30"
+    "price": 7265.61,
+    "previousClose": 7331.44,
+    "change": -65.83,
+    "changePercent": -0.9,
+    "dayHigh": 7322.6,
+    "dayLow": 7217.92,
+    "date": "2026-12-31"
   }
 }
