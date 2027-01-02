@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:58:43Z",
+  "updatedAt": "2027-01-02T02:06:11Z",
   "gold": {
     "error": "No data available"
   },
@@ -11,13 +11,13 @@
   },
   "bitcoin": {
     "symbol": "BTC-USD",
-    "price": 49138.1,
-    "previousClose": 49138.1,
+    "price": 47213.59,
+    "previousClose": 47213.59,
     "change": 0.0,
     "changePercent": 0.0,
-    "dayHigh": 49405.07,
-    "dayLow": 49080.52,
-    "date": "2027-01-01"
+    "dayHigh": 47337.44,
+    "dayLow": 46574.41,
+    "date": "2027-01-02"
   },
   "sp500": {
     "symbol": "^GSPC",
